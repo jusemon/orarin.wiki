@@ -6,5 +6,4 @@ This project is intended as a learning project, but with all my current knowledg
 
 ## Index
 
-- Objectives
-- Overall Architecture
+- [[Objetives]]
