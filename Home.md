@@ -6,4 +6,4 @@ This project is intended as a learning project, but with all my current knowledg
 
 ## Index
 
-- [[01 - Objetives]]
+- [[01. Objetives]]
